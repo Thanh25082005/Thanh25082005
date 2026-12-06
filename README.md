@@ -1,150 +1,122 @@
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Vu%20Van%20Thanh&fontSize=42&fontColor=fff&fontAlignY=32&desc=Computer%20Science%20Student%20|%20Algorithm%20Enthusiast%20|%20AI%20Explorer&descAlignY=52&descSize=18" alt="Header"/>
-</p>
+# Vũ Văn Thanh
 
-<p align="center">
-  <a href="https://github.com/ThanhABC">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6AD3F7&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=Welcome+to+my+GitHub+Profile;Passionate+about+Algorithms+and+Problem+Solving;Learning+and+Growing+Every+Day" alt="Typing SVG" />
+**AI Engineer & Computer Science Student · Hanoi University of Industry (HaUI)**
+
+Building end-to-end **LLM Agents**, **RAG Systems**, and **Computer Vision** applications · **Codeforces Expert (Max 1623)**
+
+<p>
+  <a href="https://www.linkedin.com/in/thanh-vu-695b502b5/">
+    <img src="https://img.shields.io/badge/LinkedIn-V%C5%A9%20V%C4%83n%20Thanh-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
+  <a href="mailto:thanh2005.hs@gmail.com">
+    <img src="https://img.shields.io/badge/Email-thanh2005.hs%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://codeforces.com/profile/ThanhABC">
+    <img src="https://img.shields.io/badge/Codeforces-Expert%20%281623%29-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a>
+  <img src="https://img.shields.io/badge/Location-Hanoi%2C%20Vietnam-1E293B?style=for-the-badge" alt="Location" />
 </p>
+
+</div>
 
 ---
 
 ## About Me
 
-<img align="right" alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
-
-```yaml
-name: Vu Van Thanh
-located_in: Vietnam
-education: Computer Science Student
-
-fields_of_interest:
-  - Data Structures and Algorithms
-  - Competitive Programming
-  - Artificial Intelligence
-  - Software Development
-
-currently_learning:
-  - Advanced Algorithms
-  - C++ and Python
-  - Machine Learning Basics
-  - Clean Code
-  - Git Workflow
-
-hobbies:
-  - Problem Solving
-  - Building Small Projects
-  - Learning New Technologies
-
-goal: Become a skilled Software Engineer
-working_style: Consistent practice, continuous learning, and practical building
-```
-
-<br clear="both">
+- Computer Science student at **Hanoi University of Industry (HaUI)** focusing on **Applied AI (LLM Agents, RAG, OCR, Computer Vision)** and **Full-Stack AI Systems**.
+- Experienced in shipping **containerized, end-to-end AI applications** — combining model development and retrieval pipelines with **FastAPI** services, **Next.js** interfaces, and **Docker** deployments.
+- Strong algorithmic and problem-solving foundation as a **Codeforces Expert (Max Rating: 1623)** in **C++** and **Python**.
+- **Open to:** AI Engineer, Machine Learning Engineer, and Software / Backend Engineer internships and opportunities.
 
 ---
 
-## What I'm Focusing On
+## Featured Projects
 
 <table>
   <tr>
-    <td><b>Currently Learning</b></td>
-    <td>Data Structures and Algorithms, C++, Python, and AI fundamentals</td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thanh25082005/CV_Screen_AI">CV_Screen_AI</a></h3>
+      <p><b>Smart CV Screening &amp; Matching Platform</b></p>
+      <p>
+        End-to-end AI recruitment platform featuring multi-modal CV ingestion (<b>PaddleOCR</b>),
+        <b>GPT-4o</b> structured extraction with an LLM evaluator, <b>Hybrid Search</b> (BM25 + <code>bge-m3</code> Vector Search + RRF),
+        grounded RAG candidate chat, and <b>Celery</b> batch workers.
+      </p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Next.js</code> <code>PostgreSQL</code> <code>PaddleOCR</code> <code>Celery</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thanh25082005/MentorX_Agent">MentorX_Agent</a></h3>
+      <p><b>Agentic AI Academy Advisor</b></p>
+      <p>
+        Conversational AI agent built on <b>LangGraph + ReAct reasoning</b>, supporting multi-flow intent classification,
+        automated tool calling (course lookup, fee calculator, DuckDuckGo web search),
+        and vector-based <b>RAG</b> over internal course documentation.
+      </p>
+      <p><code>Python</code> <code>LangGraph</code> <code>ReAct</code> <code>RAG</code> <code>FastAPI</code> <code>Docker</code></p>
+    </td>
   </tr>
   <tr>
-    <td><b>I Enjoy</b></td>
-    <td>Problem solving and building useful tools or small projects</td>
-  </tr>
-  <tr>
-    <td><b>Technical Direction</b></td>
-    <td>Software Engineering, Backend Development, and Artificial Intelligence</td>
-  </tr>
-  <tr>
-    <td><b>Goal</b></td>
-    <td>Become a better engineer through consistent practice and real projects</td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thanh25082005/emotion-classification">Emora (emotion-classification)</a></h3>
+      <p><b>Real-Time Facial Emotion Recognition</b></p>
+      <p>
+        Two-stage Computer Vision web application combining <b>YOLOv8n</b> face detection and
+        <b>EfficientNet-B2</b> 7-class emotion classification for real-time webcam, image, and video inference
+        across a decoupled AI service, backend, and frontend.
+      </p>
+      <p><code>Python</code> <code>PyTorch</code> <code>YOLOv8</code> <code>EfficientNet-B2</code> <code>FastAPI</code> <code>JavaScript</code> <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Thanh25082005/FAS">FAS (Face Anti-Spoofing)</a></h3>
+      <p><b>Face Liveness &amp; Spoof Detection System</b></p>
+      <p>
+        Custom <b>Hybrid-CDCN-ReSViT</b> (Central Difference CNN + Vision Transformer fusion) and
+        <b>MobileNetV3</b> models for live-vs-spoof authentication, exposed via a <b>FastAPI</b> inference API
+        with an interactive web demo.
+      </p>
+      <p><code>Python</code> <code>PyTorch</code> <code>TorchVision</code> <code>OpenCV</code> <code>FastAPI</code></p>
+    </td>
   </tr>
 </table>
 
----
-
-## Tech Stack and Tools
-
-### Languages
-
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&labelColor=0F172A&color=00599C" alt="C++"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&labelColor=0F172A&color=3776AB" alt="Python"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&labelColor=0F172A&color=A8B9CC" alt="C"/>
-</p>
-
-### Tools and Platforms
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&labelColor=0F172A&color=F05032" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=for-the-badge&labelColor=0F172A&color=181717" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Linux-Development-FCC624?style=for-the-badge&labelColor=0F172A&color=FCC624" alt="Linux"/>
-  <img src="https://img.shields.io/badge/VS%20Code-Code%20Editor-007ACC?style=for-the-badge&labelColor=0F172A&color=007ACC" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Ubuntu-Workspace-E95420?style=for-the-badge&labelColor=0F172A&color=E95420" alt="Ubuntu"/>
-</p>
+> **Also built:** [OlpAI Chatbot (`Chat-bot`)](https://github.com/Thanh25082005/Chat-bot) — streaming multi-turn LLM web chat application for HaUI (Python, Docker, Vercel).
 
 ---
 
-## Competitive Programming
+## Technical Skills
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, C++, TypeScript, JavaScript, SQL |
+| **AI / ML & LLM** | PyTorch, LangGraph, RAG, Hybrid Search (BM25 + Vector / RRF), YOLOv8, PaddleOCR, OpenCV, ViT / CNNs |
+| **Backend & Web** | FastAPI, Next.js, Celery, PostgreSQL, REST APIs |
+| **DevOps & Tools** | Docker, Docker Compose, Linux (Ubuntu), Git, GitHub, Vercel |
 
 <p align="center">
-  <a href="https://codeforces.com/profile/ThanhABC">
-    <img src="https://img.shields.io/badge/Codeforces-ThanhABC-1F8ACB?style=for-the-badge&labelColor=0F172A&color=1F8ACB" alt="Codeforces Profile"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=ThanhABC&theme=github_dark&disable_animations=false&show_icons=false" alt="Codeforces Stats" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ---
 
-## Connect With Me
+## Competitive Programming & Highlights
 
-<p align="center">
-  <a href="https://www.facebook.com/van.thanh.vu.829777">
-    <img src="https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&labelColor=0F172A&color=1877F2" alt="Facebook"/>
-  </a>
-  <a href="https://codeforces.com/profile/ThanhABC">
-    <img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&labelColor=0F172A&color=1F8ACB" alt="Codeforces"/>
-  </a>
-  <a href="https://www.linkedin.com/in/thanh-vu-695b502b5/">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&labelColor=0F172A&color=0A66C2" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&labelColor=0F172A&color=D14836" alt="Email"/>
-  </a>
-</p>
+- **Codeforces:** [`ThanhABC`](https://codeforces.com/profile/ThanhABC) — **Expert** (Max Rating: **1623**), with strong proficiency in Data Structures, Algorithms, and C++ optimization.
+- **Production Mindset:** Focus on clean architecture, reproducible Docker setups, automated testing, and end-to-end deployable AI services rather than notebook-only experiments.
 
 ---
 
-## Random Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
-
----
-
-## A Small Note
-
-<p align="center">
-  <i>Thanks for visiting my profile.</i><br>
-  <i>I am always happy to learn, improve, and connect with others.</i><br><br>
-  <b>If you find my projects useful, consider giving them a star.</b>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="Footer"/>
-</p>
-
+<div align="center">
+  <b>Interested in collaborating or discussing AI / Software Engineering roles?</b><br />
+  Reach out via <a href="mailto:thanh2005.hs@gmail.com">thanh2005.hs@gmail.com</a> or connect on <a href="https://www.linkedin.com/in/thanh-vu-695b502b5/">LinkedIn</a>.
+</div>
