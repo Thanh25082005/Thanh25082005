@@ -27,7 +27,7 @@ jobs:
           github_token: ${{ secrets.PROFILE_TOKEN || github.token }}
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=#0284c7&color_dots=#ebedf0,#bae6fd,#38bdf8,#0284c7,#4f46e5
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#22d3ee&color_dots=#161b22,#0c2d48,#0369a1,#38bdf8,#818cf8
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#22d3ee&color_dots=#161b22,#115e75,#0284c7,#38bdf8,#818cf8
 
       - name: Generate live GitHub & Codeforces telemetry SVG
         env:
