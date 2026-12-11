@@ -42,7 +42,7 @@
     <text x="20" y="27" class="hud" font-size="10" font-weight="600" fill="#38BDF8" letter-spacing="1.4">ACADEMICS &amp; RESEARCH</text>
     <text x="20" y="65" class="sans" font-size="30" font-weight="800" fill="#F8FAFC">3.41 <tspan font-size="15" font-weight="600" fill="#64748B">/ 4.0</tspan></text>
     <text x="20" y="88" class="sans" font-size="12" fill="#CBD5E1">B.S. Computer Science @ HaUI</text>
-    <text x="20" y="103" class="hud" font-size="10" fill="#64748B">Lab ISA Member · HIT Mentor</text>
+    <text x="20" y="103" class="hud" font-size="10" fill="#64748B">Lab ISA Research Member</text>
   </g>
 
   <!-- Card 2: Honors -->
