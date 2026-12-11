@@ -24,13 +24,14 @@ jobs:
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.PROFILE_TOKEN || github.token }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=0284c7&color_dots=#ebedf0,#bae6fd,#38bdf8,#0284c7,#4f46e5
-            dist/github-contribution-grid-snake-dark.svg?color_snake=22d3ee&color_dots=#161b22,#0c2d48,#0369a1,#38bdf8,#818cf8
+            dist/github-contribution-grid-snake.svg?color_snake=#0284c7&color_dots=#ebedf0,#bae6fd,#38bdf8,#0284c7,#4f46e5
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#22d3ee&color_dots=#161b22,#0c2d48,#0369a1,#38bdf8,#818cf8
 
       - name: Generate live GitHub & Codeforces telemetry SVG
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
           CF_HANDLE: ThanhABC
           OUTPUT_PATH: dist/live-stats.svg

@@ -59,84 +59,7 @@
   <img src="./assets/divider.svg" alt="Cyber Neon Divider" width="100%" />
 </p>
 
-## `02` // Featured AI Systems &amp; Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://evomlabs.com/">Evom Labs</a> <sub><code>Voice AI · Production</code></sub></h3>
-      <p><b>Multilingual Real-Time Voice AI Platform</b> <i>(Past work @ AHT Tech)</i></p>
-      <p>
-        Integrated and optimized inference for fine-tuned STT/TTS models (<b>Loli 2.5</b> &amp; <b>Loly 3.5</b>);
-        built streaming voice-agent pipelines (STT → LLM → TTS) with WebSocket pre-warming,
-        token prefetching, <code>torch.compile</code>, caching, dynamic batching, and full-stack Studio/API services.
-      </p>
-      <p><code>Python</code> <code>PyTorch</code> <code>FastAPI</code> <code>WebSocket</code> <code>torch.compile</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://ttoryai.com/">TTory</a> <sub><code>Top 5 / 17 · Venture Up 2026</code></sub></h3>
-      <p><b>Real-Time Korean → Vietnamese Live Translation</b></p>
-      <p>
-        Streaming ASR + LLM translation pipeline with partial-to-final caption stabilization
-        balancing latency against translation fidelity, paired with Supabase auth and IndexedDB transcript history
-        for international students.
-      </p>
-      <p><code>Python</code> <code>FastAPI</code> <code>WebSocket</code> <code>Streaming ASR</code> <code>LLMs</code> <code>Supabase</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Thanh25082005/CV_Screen_AI">CV_Screen_AI</a> <sub><code>Open Source · Hybrid RAG</code></sub></h3>
-      <p><b>Smart CV Screening &amp; Candidate Matching Platform</b></p>
-      <p>
-        Multi-modal resume ingestion (<b>PaddleOCR</b>), <b>GPT-4o</b> structured extraction with agentic
-        Data Evaluator &amp; Response Critic layers, <b>Hybrid Search</b> (BM25 + <code>pgvector</code> / <code>bge-m3</code> + RRF),
-        grounded RAG chat, and async <b>Celery</b> + Redis batch workers.
-      </p>
-      <p><code>FastAPI</code> <code>LangChain</code> <code>GPT-4o</code> <code>PaddleOCR</code> <code>pgvector</code> <code>Celery</code> <code>Next.js</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Thanh25082005/MentorX_Agent">MentorX_Agent</a> <sub><code>Open Source · Agentic AI</code></sub></h3>
-      <p><b>Agentic AI Academic Advisor</b></p>
-      <p>
-        Conversational AI agent powered by <b>LangGraph + ReAct reasoning</b> with multi-flow intent routing,
-        automated tool calling (course lookup, tuition calculator, live web search),
-        persistent conversation memory, and vector-based <b>RAG</b>.
-      </p>
-      <p><code>Python</code> <code>LangGraph</code> <code>ReAct</code> <code>Tool Calling</code> <code>RAG</code> <code>FastAPI</code> <code>Docker</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Thanh25082005/emotion-classification">Emora</a> <sub><code>Open Source · Real-Time CV</code></sub></h3>
-      <p><b>Real-Time Facial Emotion Recognition</b></p>
-      <p>
-        Two-stage computer vision pipeline combining <b>YOLOv8n</b> face detection and
-        <b>EfficientNet-B2</b> 7-class emotion classification accelerated with <b>ONNX Runtime</b>
-        for live webcam, image, and video inference across decoupled AI, FastAPI, and React services.
-      </p>
-      <p><code>Python</code> <code>PyTorch</code> <code>YOLOv8</code> <code>ONNX Runtime</code> <code>FastAPI</code> <code>React</code> <code>Docker</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/TeamTK25/FaceDetectAI">FaceDetectAI</a> &amp; <a href="https://github.com/Thanh25082005/FAS">FAS</a> <sub><code>Open Source · 4-Stage CV</code></sub></h3>
-      <p><b>Face Recognition, Tracking &amp; Anti-Spoofing</b></p>
-      <p>
-        End-to-end 4-stage video pipeline integrating <b>SCRFD</b> detection, <b>ArcFace</b> identity embeddings,
-        <b>ByteTrack</b> multi-object tracking, and custom <b>Hybrid-CDCN-ReSViT</b> / <b>MobileNetV3</b>
-        liveness detection to reject presentation attacks.
-      </p>
-      <p><code>PyTorch</code> <code>OpenCV</code> <code>InsightFace</code> <code>SCRFD</code> <code>ArcFace</code> <code>ByteTrack</code> <code>FastAPI</code></p>
-    </td>
-  </tr>
-</table>
-
-> **Also engineered:** **Arabic OCR / VLM Research** (fine-tuning &amp; CER/WER benchmarking) and **[OlpAI Chatbot (`Chat-bot`)](https://github.com/Thanh25082005/Chat-bot)** — streaming multi-turn LLM web chat interface for HaUI.
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="Cyber Neon Divider" width="100%" />
-</p>
-
-## `03` // Tech Stack &amp; Inference Ecosystem
+## `02` // Tech Stack &amp; Inference Ecosystem
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,cpp,ts,js,pytorch,tensorflow,opencv,fastapi,nextjs,react,postgres,redis,mongodb,supabase,docker,kubernetes,linux,git&perline=9&theme=dark" alt="Tech Stack Icons" />
@@ -154,7 +77,7 @@
   <img src="./assets/divider.svg" alt="Cyber Neon Divider" width="100%" />
 </p>
 
-## `04` // Research &amp; Honors
+## `03` // Research &amp; Honors
 
 > **Published Journal Paper (March 2026)** — *Co-author (2nd of 6)*
 > **"Applying Machine Learning Algorithms for Career Orientation Prediction in Middle School Students"**
@@ -182,7 +105,7 @@
   <img src="./assets/divider.svg" alt="Cyber Neon Divider" width="100%" />
 </p>
 
-## `05` // Live Telemetry &amp; Contribution Activity
+## `04` // Live Telemetry &amp; Contribution Activity
 
 <p align="center">
   <a href="https://codeforces.com/profile/ThanhABC">
