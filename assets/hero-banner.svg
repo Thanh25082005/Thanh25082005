@@ -1,0 +1,303 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" width="960" height="290" role="img" aria-label="Vu Van Thanh - AI Engineer Cyber Neural Neon Banner">
+  <defs>
+    <!-- Background & Glow Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#091120"/>
+    </linearGradient>
+
+    <radialGradient id="cyanAura" cx="22%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="indigoAura" cx="82%" cy="46%" r="46%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.26"/>
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="35%" stop-color="#E0F2FE"/>
+      <stop offset="65%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+
+    <linearGradient id="synapseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <linearGradient id="scanBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft Glow Filter -->
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Subtle Cyber Grid Pattern -->
+    <pattern id="cyberGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.65" stroke-opacity="0.5"/>
+      <circle cx="0" cy="0" r="0.9" fill="#38BDF8" fill-opacity="0.22"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="956" height="286" rx="16"/>
+    </clipPath>
+
+    <!-- Neural Packet Paths -->
+    <path id="netPath1" d="M 48 92 C 110 78, 138 118, 198 106 C 242 96, 265 138, 310 132"/>
+    <path id="netPath2" d="M 36 184 C 95 198, 135 154, 196 168 C 242 178, 268 148, 310 132"/>
+    <path id="netPath3" d="M 655 132 C 708 112, 745 86, 808 102 C 858 114, 886 84, 922 98"/>
+    <path id="netPath4" d="M 655 132 C 712 162, 756 196, 818 182 C 864 172, 892 204, 928 190"/>
+  </defs>
+
+  <style>
+    .hud { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes scanSweep {
+      0% { transform: translateX(-260px); }
+      100% { transform: translateX(1020px); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes barWave1 { 0%,100% { transform: scaleY(0.32); } 50% { transform: scaleY(1); } }
+    @keyframes barWave2 { 0%,100% { transform: scaleY(0.92); } 50% { transform: scaleY(0.26); } }
+    @keyframes barWave3 { 0%,100% { transform: scaleY(0.45); } 50% { transform: scaleY(0.95); } }
+    @keyframes barWave4 { 0%,100% { transform: scaleY(0.85); } 50% { transform: scaleY(0.35); } }
+    @keyframes dashFlow {
+      0% { stroke-dashoffset: 48; }
+      100% { stroke-dashoffset: 0; }
+    }
+
+    .live-dot { animation: pulseDot 1.8s ease-in-out infinite; }
+    .n-pulse-a { animation: nodePulse 2.8s ease-in-out infinite; }
+    .n-pulse-b { animation: nodePulse 3.4s ease-in-out 0.9s infinite; }
+    .n-pulse-c { animation: nodePulse 2.4s ease-in-out 1.5s infinite; }
+    .scan-bar { animation: scanSweep 6.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .dash-line { stroke-dasharray: 6 6; animation: dashFlow 2.6s linear infinite; }
+
+    .wb { transform-box: fill-box; transform-origin: center; }
+    .w1 { animation: barWave1 1.35s ease-in-out infinite; }
+    .w2 { animation: barWave2 1.15s ease-in-out 0.1s infinite; }
+    .w3 { animation: barWave3 1.55s ease-in-out 0.2s infinite; }
+    .w4 { animation: barWave4 1.25s ease-in-out 0.3s infinite; }
+    .w5 { animation: barWave1 1.45s ease-in-out 0.45s infinite; }
+    .w6 { animation: barWave2 1.2s ease-in-out 0.25s infinite; }
+    .w7 { animation: barWave3 1.6s ease-in-out 0.15s infinite; }
+    .w8 { animation: barWave4 1.3s ease-in-out 0.35s infinite; }
+  </style>
+
+  <!-- Main Card Frame -->
+  <g clip-path="url(#cardClip)">
+    <rect x="2" y="2" width="956" height="286" rx="16" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="956" height="286" fill="url(#cyberGrid)"/>
+    <rect x="2" y="2" width="956" height="286" fill="url(#cyanAura)"/>
+    <rect x="2" y="2" width="956" height="286" fill="url(#indigoAura)"/>
+
+    <!-- Sweeping Cyber Scan Beam -->
+    <rect class="scan-bar" x="0" y="2" width="220" height="286" fill="url(#scanBeam)" opacity="0.28"/>
+
+    <!-- Left Neural Network Graph -->
+    <g fill="none" stroke="url(#synapseGrad)" stroke-width="1.2">
+      <use href="#netPath1"/>
+      <use href="#netPath2"/>
+      <path d="M 48 92 L 106 142 L 36 184" stroke="#22D3EE" stroke-opacity="0.28"/>
+      <path d="M 106 142 L 198 106 L 196 168 L 106 142" stroke="#38BDF8" stroke-opacity="0.32"/>
+      <path d="M 198 106 L 266 136 L 196 168" stroke="#6366F1" stroke-opacity="0.35"/>
+      <path d="M 64 232 L 138 212 L 196 168" stroke="#38BDF8" stroke-opacity="0.24" class="dash-line"/>
+    </g>
+
+    <!-- Left Neural Nodes -->
+    <g filter="url(#neonGlow)">
+      <circle cx="48" cy="92" r="3.4" fill="#22D3EE" class="n-pulse-a"/>
+      <circle cx="106" cy="142" r="4.2" fill="#38BDF8" class="n-pulse-b"/>
+      <circle cx="36" cy="184" r="3" fill="#818CF8" class="n-pulse-c"/>
+      <circle cx="198" cy="106" r="3.6" fill="#22D3EE" class="n-pulse-c"/>
+      <circle cx="196" cy="168" r="3.8" fill="#6366F1" class="n-pulse-a"/>
+      <circle cx="266" cy="136" r="2.8" fill="#38BDF8" class="n-pulse-b"/>
+      <circle cx="64" cy="232" r="2.5" fill="#22D3EE" opacity="0.6"/>
+      <circle cx="138" cy="212" r="2.8" fill="#818CF8" opacity="0.7"/>
+    </g>
+
+    <!-- Right Neural Network Graph -->
+    <g fill="none" stroke="url(#synapseGrad)" stroke-width="1.2">
+      <use href="#netPath3"/>
+      <use href="#netPath4"/>
+      <path d="M 922 98 L 866 144 L 928 190" stroke="#818CF8" stroke-opacity="0.3"/>
+      <path d="M 866 144 L 808 102 L 818 182 L 866 144" stroke="#6366F1" stroke-opacity="0.34"/>
+      <path d="M 808 102 L 732 138 L 818 182" stroke="#22D3EE" stroke-opacity="0.32"/>
+      <path d="M 900 232 L 842 214 L 818 182" stroke="#A855F7" stroke-opacity="0.26" class="dash-line"/>
+    </g>
+
+    <!-- Right Neural Nodes -->
+    <g filter="url(#neonGlow)">
+      <circle cx="922" cy="98" r="3.4" fill="#818CF8" class="n-pulse-b"/>
+      <circle cx="866" cy="144" r="4.2" fill="#A855F7" class="n-pulse-a"/>
+      <circle cx="928" cy="190" r="3" fill="#22D3EE" class="n-pulse-c"/>
+      <circle cx="808" cy="102" r="3.6" fill="#38BDF8" class="n-pulse-a"/>
+      <circle cx="818" cy="182" r="3.8" fill="#6366F1" class="n-pulse-b"/>
+      <circle cx="732" cy="138" r="2.8" fill="#22D3EE" class="n-pulse-c"/>
+      <circle cx="900" cy="232" r="2.5" fill="#A855F7" opacity="0.6"/>
+      <circle cx="842" cy="214" r="2.8" fill="#38BDF8" opacity="0.7"/>
+    </g>
+
+    <!-- Travelling Glowing Data Packets along Synapses -->
+    <g filter="url(#neonGlow)">
+      <circle r="3" fill="#67E8F9">
+        <animateMotion dur="3.6s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#netPath1"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.8" fill="#A5B4FC">
+        <animateMotion dur="4.2s" begin="1.1s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#netPath2"/>
+        </animateMotion>
+      </circle>
+      <circle r="3" fill="#67E8F9">
+        <animateMotion dur="3.8s" begin="0.5s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#netPath3"/>
+        </animateMotion>
+      </circle>
+      <circle r="2.8" fill="#C084FC">
+        <animateMotion dur="4.4s" begin="1.7s" repeatCount="indefinite" rotate="auto">
+          <mpath href="#netPath4"/>
+        </animateMotion>
+      </circle>
+    </g>
+
+    <!-- Top HUD Telemetry Strip -->
+    <g>
+      <rect x="24" y="18" width="912" height="30" rx="8" fill="#0B1220" fill-opacity="0.78" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="42" cy="33" r="4" fill="#10B981" class="live-dot" filter="url(#neonGlow)"/>
+      <text x="54" y="37" class="hud" font-size="11" fill="#94A3B8" letter-spacing="1.2">
+        <tspan fill="#34D399" font-weight="600">ONLINE</tspan>
+        <tspan fill="#475569">  //  </tspan>
+        <tspan fill="#CBD5E1">HANOI, VN</tspan>
+        <tspan fill="#64748B"> · 21.03°N 105.85°E · ICT GMT+7</tspan>
+      </text>
+
+      <!-- Live Voice AI Spectrum (Top Right inside HUD) -->
+      <g transform="translate(652, 23)">
+        <text x="-82" y="14" class="hud" font-size="10" fill="#64748B" letter-spacing="1">VOICE.AI</text>
+        <rect class="wb w1" x="0" y="3" width="3" height="14" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w2" x="6" y="1" width="3" height="18" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w3" x="12" y="4" width="3" height="12" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w4" x="18" y="0" width="3" height="20" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w5" x="24" y="2" width="3" height="16" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w6" x="30" y="5" width="3" height="10" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w7" x="36" y="1" width="3" height="18" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w8" x="42" y="3" width="3" height="14" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w2" x="48" y="5" width="3" height="10" rx="1.5" fill="url(#waveGrad)"/>
+        <rect class="wb w4" x="54" y="2" width="3" height="16" rx="1.5" fill="url(#waveGrad)"/>
+      </g>
+
+      <!-- Open to Roles Pill -->
+      <rect x="742" y="23" width="184" height="20" rx="10" fill="#0F2937" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="834" y="36.5" text-anchor="middle" class="hud" font-size="10" font-weight="600" fill="#67E8F9" letter-spacing="0.9">OPEN TO AI ROLES</text>
+    </g>
+
+    <!-- Center Hero Typography -->
+    <g text-anchor="middle">
+      <text x="480" y="92" class="hud" font-size="11.5" font-weight="600" fill="#38BDF8" letter-spacing="4">
+        AI ENGINEER · RESEARCH · DEPLOY
+      </text>
+
+      <!-- Glow Shadow Layer + Crisp Foreground Title -->
+      <text x="480" y="146" class="sans" font-size="50" font-weight="800" fill="#22D3EE" opacity="0.22" letter-spacing="1.5" filter="url(#softGlow)">
+        VŨ VĂN THANH
+      </text>
+      <text x="480" y="146" class="sans" font-size="50" font-weight="800" fill="url(#nameGrad)" letter-spacing="1.5">
+        VŨ VĂN THANH
+      </text>
+
+      <!-- Animated Neon Underline Accent -->
+      <rect x="360" y="160" width="240" height="2.5" rx="1.25" fill="url(#borderGrad)" opacity="0.9"/>
+
+      <text x="480" y="191" class="sans" font-size="16" font-weight="500" fill="#CBD5E1" letter-spacing="0.4">
+        Real-Time Voice AI  ·  LLM Agents &amp; RAG  ·  OCR / VLMs  ·  GPU Inference
+      </text>
+
+      <text x="480" y="216" class="hud" font-size="12" fill="#94A3B8" letter-spacing="0.6">
+        "From AI research to real-world intelligent systems."
+      </text>
+    </g>
+
+    <!-- Bottom Credential Badges inside Hero -->
+    <g transform="translate(0, 238)">
+      <!-- Pill 1 -->
+      <rect x="96" y="0" width="174" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="114" cy="14" r="3" fill="#22D3EE"/>
+      <text x="125" y="18" class="hud" font-size="11" fill="#E2E8F0">CS @ HaUI · 3.41 GPA</text>
+
+      <!-- Pill 2 -->
+      <rect x="282" y="0" width="202" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#312E81" stroke-width="1"/>
+      <circle cx="300" cy="14" r="3" fill="#818CF8"/>
+      <text x="311" y="18" class="hud" font-size="11" fill="#E2E8F0">Codeforces Expert 1623</text>
+
+      <!-- Pill 3 -->
+      <rect x="496" y="0" width="180" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="514" cy="14" r="3" fill="#34D399"/>
+      <text x="525" y="18" class="hud" font-size="11" fill="#E2E8F0">8× Honors &amp; Awards</text>
+
+      <!-- Pill 4 -->
+      <rect x="688" y="0" width="176" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#3B0764" stroke-width="1"/>
+      <circle cx="706" cy="14" r="3" fill="#C084FC"/>
+      <text x="717" y="18" class="hud" font-size="11" fill="#E2E8F0">Published ML Paper</text>
+    </g>
+
+    <!-- Cyber Corner Brackets -->
+    <g stroke="#22D3EE" stroke-width="2" fill="none" stroke-opacity="0.7">
+      <path d="M 10 26 L 10 10 L 26 10"/>
+      <path d="M 934 10 L 950 10 L 950 26"/>
+      <path d="M 10 264 L 10 280 L 26 280" stroke="#6366F1"/>
+      <path d="M 934 280 L 950 280 L 950 264" stroke="#A855F7"/>
+    </g>
+  </g>
+
+  <!-- Outer Glowing Border -->
+  <rect x="2" y="2" width="956" height="286" rx="16" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>

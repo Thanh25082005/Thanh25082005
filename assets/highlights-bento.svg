@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 124" width="960" height="124" role="img" aria-label="Vu Van Thanh Key Highlights">
+  <defs>
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .hud { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    @keyframes barGlow {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .b1 { animation: barGlow 3.2s ease-in-out 0s infinite; }
+    .b2 { animation: barGlow 3.2s ease-in-out 0.8s infinite; }
+    .b3 { animation: barGlow 3.2s ease-in-out 1.6s infinite; }
+    .b4 { animation: barGlow 3.2s ease-in-out 2.4s infinite; }
+  </style>
+
+  <!-- Card 1: Academics -->
+  <g transform="translate(0, 6)">
+    <rect x="1" y="1" width="228" height="112" rx="12" fill="url(#cBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect class="b1" x="14" y="1" width="202" height="2.5" rx="1.25" fill="url(#g1)"/>
+    <text x="20" y="27" class="hud" font-size="10" font-weight="600" fill="#38BDF8" letter-spacing="1.4">ACADEMICS &amp; RESEARCH</text>
+    <text x="20" y="65" class="sans" font-size="30" font-weight="800" fill="#F8FAFC">3.41 <tspan font-size="15" font-weight="600" fill="#64748B">/ 4.0</tspan></text>
+    <text x="20" y="88" class="sans" font-size="12" fill="#CBD5E1">B.S. Computer Science @ HaUI</text>
+    <text x="20" y="103" class="hud" font-size="10" fill="#64748B">LabAI Member · HIT Mentor</text>
+  </g>
+
+  <!-- Card 2: Honors -->
+  <g transform="translate(244, 6)">
+    <rect x="1" y="1" width="228" height="112" rx="12" fill="url(#cBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect class="b2" x="14" y="1" width="202" height="2.5" rx="1.25" fill="url(#g2)"/>
+    <text x="20" y="27" class="hud" font-size="10" font-weight="600" fill="#60A5FA" letter-spacing="1.4">HONORS &amp; AWARDS</text>
+    <text x="20" y="65" class="sans" font-size="30" font-weight="800" fill="#F8FAFC">8× <tspan font-size="15" font-weight="600" fill="#64748B">Prizes</tspan></text>
+    <text x="20" y="88" class="sans" font-size="12" fill="#CBD5E1">1st AI Olympiad · Top 5 VentureUp</text>
+    <text x="20" y="103" class="hud" font-size="10" fill="#64748B">Silver National Math · 3rd OLP</text>
+  </g>
+
+  <!-- Card 3: Competitive Programming -->
+  <g transform="translate(488, 6)">
+    <rect x="1" y="1" width="228" height="112" rx="12" fill="url(#cBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect class="b3" x="14" y="1" width="202" height="2.5" rx="1.25" fill="url(#g3)"/>
+    <text x="20" y="27" class="hud" font-size="10" font-weight="600" fill="#A5B4FC" letter-spacing="1.4">COMPETITIVE CODING</text>
+    <text x="20" y="65" class="sans" font-size="30" font-weight="800" fill="#F8FAFC">1623 <tspan font-size="15" font-weight="600" fill="#818CF8">Expert</tspan></text>
+    <text x="20" y="88" class="sans" font-size="12" fill="#CBD5E1">Codeforces Peak · @ThanhABC</text>
+    <text x="20" y="103" class="hud" font-size="10" fill="#64748B">2nd ICPC HaUI '26 · C++ / Algo</text>
+  </g>
+
+  <!-- Card 4: Publication -->
+  <g transform="translate(732, 6)">
+    <rect x="1" y="1" width="227" height="112" rx="12" fill="url(#cBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <rect class="b4" x="14" y="1" width="200" height="2.5" rx="1.25" fill="url(#g4)"/>
+    <text x="20" y="27" class="hud" font-size="10" font-weight="600" fill="#34D399" letter-spacing="1.4">PUBLICATION · 2026</text>
+    <text x="20" y="65" class="sans" font-size="30" font-weight="800" fill="#F8FAFC">1 <tspan font-size="15" font-weight="600" fill="#34D399">Journal</tspan></text>
+    <text x="20" y="88" class="sans" font-size="12" fill="#CBD5E1">Co-author (2nd) · Applied ML</text>
+    <text x="20" y="103" class="hud" font-size="10" fill="#64748B">HaUI JST · Vol 62 No 3E · DOI</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 18" width="960" height="18" role="img" aria-label="Animated Cyber Neon Divider">
+  <defs>
+    <linearGradient id="baseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="15%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="85%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-200%" width="140%" height="500%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="lineClip">
+      <rect x="0" y="0" width="960" height="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes travel {
+      0% { transform: translateX(-200px); }
+      100% { transform: translateX(1020px); }
+    }
+    .beam { animation: travel 4.2s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+  </style>
+  <g clip-path="url(#lineClip)">
+    <rect x="0" y="8.5" width="960" height="1" fill="url(#baseLine)"/>
+    <rect class="beam" x="0" y="7.5" width="180" height="3" rx="1.5" fill="url(#pulseBeam)" filter="url(#glow)"/>
+    <polygon points="480,4 485,9 480,14 475,9" fill="#0D1117" stroke="#38BDF8" stroke-width="1.2"/>
+  </g>
+</svg>

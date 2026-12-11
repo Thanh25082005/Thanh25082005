@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 128" width="960" height="128" role="img" aria-label="Vu Van Thanh Neon Aurora Footer">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#091020"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="2" y="2" width="956" height="124" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .hud { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    @keyframes drift1 {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-480px); }
+    }
+    @keyframes drift2 {
+      0% { transform: translateX(-480px); }
+      100% { transform: translateX(0px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+    .w-a { animation: drift1 11s linear infinite; }
+    .w-b { animation: drift2 15s linear infinite; }
+    .tw1 { animation: twinkle 2.6s ease-in-out infinite; }
+    .tw2 { animation: twinkle 3.3s ease-in-out 0.9s infinite; }
+    .tw3 { animation: twinkle 2.9s ease-in-out 1.7s infinite; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect x="2" y="2" width="956" height="124" rx="14" fill="url(#fBg)"/>
+
+    <!-- Twinkling Stars / Neural Sparks -->
+    <circle cx="88" cy="28" r="1.6" fill="#22D3EE" class="tw1"/>
+    <circle cx="176" cy="44" r="1.3" fill="#818CF8" class="tw2"/>
+    <circle cx="284" cy="22" r="1.5" fill="#38BDF8" class="tw3"/>
+    <circle cx="688" cy="26" r="1.6" fill="#A855F7" class="tw2"/>
+    <circle cx="792" cy="40" r="1.4" fill="#22D3EE" class="tw1"/>
+    <circle cx="876" cy="24" r="1.7" fill="#38BDF8" class="tw3"/>
+
+    <!-- Flowing Dual Neon Waves -->
+    <path class="w-a" fill="url(#wave1)" d="M 0 86 Q 120 56 240 86 T 480 86 T 720 86 T 960 86 T 1200 86 T 1440 86 L 1440 130 L 0 130 Z"/>
+    <path class="w-b" fill="url(#wave2)" d="M 0 96 Q 120 72 240 96 T 480 96 T 720 96 T 960 96 T 1200 96 T 1440 96 L 1440 130 L 0 130 Z"/>
+
+    <!-- Center Closing Statement -->
+    <text x="480" y="42" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC" letter-spacing="0.4">
+      Let's build intelligent, low-latency AI systems together.
+    </text>
+    <text x="480" y="66" text-anchor="middle" class="hud" font-size="11.5" fill="#67E8F9" letter-spacing="1.2">
+      thanhvv.info  ·  thanh2005.hs@gmail.com  ·  @Thanh25082005
+    </text>
+  </g>
+  <rect x="2" y="2" width="956" height="124" rx="14" fill="none" stroke="url(#fBorder)" stroke-width="1.3"/>
+</svg>

@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 328" width="960" height="328" role="img" aria-label="Vu Van Thanh Interactive Profile Terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0C1426"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="hudBarCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="hudBarIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="hudBarEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="tGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes orbit {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbitRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes pulseBar {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+    .cursor { animation: blink 1.05s step-end infinite; }
+    .ring1 { transform-box: fill-box; transform-origin: center; animation: orbit 14s linear infinite; }
+    .ring2 { transform-box: fill-box; transform-origin: center; animation: orbitRev 10s linear infinite; }
+    .p1 { animation: pulseBar 2.6s ease-in-out infinite; }
+    .p2 { animation: pulseBar 2.6s ease-in-out 0.65s infinite; }
+    .p3 { animation: pulseBar 2.6s ease-in-out 1.3s infinite; }
+    .p4 { animation: pulseBar 2.6s ease-in-out 1.95s infinite; }
+  </style>
+
+  <!-- Terminal Window Frame -->
+  <rect x="2" y="2" width="956" height="324" rx="14" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.4"/>
+
+  <!-- Top Title Bar -->
+  <path d="M 16 2 L 944 2 Q 958 2 958 16 L 958 38 L 2 38 L 2 16 Q 2 2 16 2 Z" fill="#0F172A" fill-opacity="0.92"/>
+  <line x1="2" y1="38" x2="958" y2="38" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="22" cy="20" r="5.5" fill="#F43F5E" opacity="0.9"/>
+  <circle cx="40" cy="20" r="5.5" fill="#F59E0B" opacity="0.9"/>
+  <circle cx="58" cy="20" r="5.5" fill="#10B981" opacity="0.9"/>
+  <text x="480" y="24" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">thanh@ai-engineer:~/profile — zsh</text>
+  <text x="938" y="24" text-anchor="end" class="mono" font-size="10.5" fill="#38BDF8">UTF-8 · GPU READY</text>
+
+  <!-- Left Pane: Terminal Profile Spec -->
+  <g transform="translate(24, 62)" class="mono" font-size="12.2">
+    <text x="0" y="0">
+      <tspan fill="#34D399" font-weight="700">➜</tspan>
+      <tspan fill="#38BDF8" font-weight="600"> ~/profile</tspan>
+      <tspan fill="#E2E8F0"> cat engineer.yaml</tspan>
+    </text>
+
+    <text x="0" y="28">
+      <tspan fill="#38BDF8">name:</tspan>
+      <tspan x="96" fill="#F8FAFC">"Vũ Văn Thanh"</tspan>
+    </text>
+    <text x="0" y="50">
+      <tspan fill="#38BDF8">role:</tspan>
+      <tspan x="96" fill="#E2E8F0">"AI Engineer · Applied ML &amp; Inference"</tspan>
+    </text>
+    <text x="0" y="72">
+      <tspan fill="#38BDF8">education:</tspan>
+      <tspan x="96" fill="#E2E8F0">"B.S. Computer Science @ HaUI (GPA 3.41/4.0)"</tspan>
+    </text>
+    <text x="0" y="94">
+      <tspan fill="#38BDF8">experience:</tspan>
+      <tspan x="96" fill="#CBD5E1">"Former AI Developer @ AHT Tech (BC3 AI HIVE)"</tspan>
+    </text>
+    <text x="0" y="116">
+      <tspan fill="#38BDF8">research:</tspan>
+      <tspan x="96" fill="#CBD5E1">"LabAI @ HaUI · Published ML Paper (Mar 2026)"</tspan>
+    </text>
+    <text x="0" y="138">
+      <tspan fill="#38BDF8">specialties:</tspan>
+    </text>
+    <text x="14" y="160">
+      <tspan fill="#818CF8">-</tspan>
+      <tspan fill="#E2E8F0"> Real-Time Voice AI (Streaming STT / TTS, TTFA &amp; RTF)</tspan>
+    </text>
+    <text x="14" y="180">
+      <tspan fill="#818CF8">-</tspan>
+      <tspan fill="#E2E8F0"> LLM Agents, Hybrid RAG (pgvector + BM25 + RRF)</tspan>
+    </text>
+    <text x="14" y="200">
+      <tspan fill="#818CF8">-</tspan>
+      <tspan fill="#E2E8F0"> OCR / VLMs, Computer Vision &amp; Model Fine-Tuning</tspan>
+    </text>
+    <text x="14" y="220">
+      <tspan fill="#818CF8">-</tspan>
+      <tspan fill="#E2E8F0"> GPU Serving (vLLM, TensorRT, ONNX, torch.compile)</tspan>
+    </text>
+
+    <text x="0" y="246">
+      <tspan fill="#34D399" font-weight="700">➜</tspan>
+      <tspan fill="#38BDF8" font-weight="600"> ~/profile</tspan>
+      <tspan fill="#94A3B8"> echo "Measure first, then optimize."</tspan>
+    </text>
+    <rect x="372" y="234" width="8" height="15" rx="1.5" fill="#22D3EE" class="cursor" filter="url(#tGlow)"/>
+  </g>
+
+  <!-- Vertical Separator -->
+  <line x1="650" y1="54" x2="650" y2="306" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Right Pane: Neural Engine HUD -->
+  <g transform="translate(672, 54)">
+    <text x="0" y="12" class="mono" font-size="10.5" font-weight="600" fill="#38BDF8" letter-spacing="1.6">CORE DOMAINS // HUD</text>
+
+    <!-- Animated Radar / Core Ring -->
+    <g transform="translate(132, 86)">
+      <circle cx="0" cy="0" r="52" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#22D3EE" stroke-width="1.4" stroke-dasharray="22 12 8 12" stroke-opacity="0.75" class="ring1"/>
+      <circle cx="0" cy="0" r="32" fill="none" stroke="#818CF8" stroke-width="1.3" stroke-dasharray="14 10" stroke-opacity="0.8" class="ring2"/>
+      <circle cx="0" cy="0" r="18" fill="#0F172A" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.5"/>
+      <text x="0" y="4" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#67E8F9">AI</text>
+    </g>
+
+    <!-- Domain Telemetry Indicators (qualitative focus signals, no arbitrary %) -->
+    <g transform="translate(0, 154)" class="mono" font-size="10.5">
+      <text x="0" y="0" fill="#CBD5E1">VOICE AI &amp; STREAMING</text>
+      <text x="262" y="0" text-anchor="end" fill="#22D3EE">ACTIVE</text>
+      <rect x="0" y="6" width="262" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="0" y="6" width="234" height="5" rx="2.5" fill="url(#hudBarCyan)" class="p1"/>
+
+      <text x="0" y="30" fill="#CBD5E1">LLM AGENTS &amp; RAG</text>
+      <text x="262" y="30" text-anchor="end" fill="#818CF8">ACTIVE</text>
+      <rect x="0" y="36" width="262" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="0" y="36" width="222" height="5" rx="2.5" fill="url(#hudBarIndigo)" class="p2"/>
+
+      <text x="0" y="60" fill="#CBD5E1">OCR · VLMS · VISION</text>
+      <text x="262" y="60" text-anchor="end" fill="#34D399">ACTIVE</text>
+      <rect x="0" y="66" width="262" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="0" y="66" width="214" height="5" rx="2.5" fill="url(#hudBarEmerald)" class="p3"/>
+
+      <text x="0" y="90" fill="#CBD5E1">GPU INFERENCE &amp; OPS</text>
+      <text x="262" y="90" text-anchor="end" fill="#38BDF8">ACTIVE</text>
+      <rect x="0" y="96" width="262" height="5" rx="2.5" fill="#1E293B"/>
+      <rect x="0" y="96" width="228" height="5" rx="2.5" fill="url(#hudBarCyan)" class="p4"/>
+    </g>
+  </g>
+</svg>
