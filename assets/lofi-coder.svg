@@ -1,0 +1,455 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 340" width="360" height="340" role="img" aria-label="Late-Night Anime Lo-Fi Coding Sticker Animation">
+  <defs>
+    <!-- Night Sky and Cozy Room Gradients -->
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#060A17"/>
+      <stop offset="55%" stop-color="#101B36"/>
+      <stop offset="100%" stop-color="#1B2C52"/>
+    </linearGradient>
+
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF9C3" stop-opacity="0.62"/>
+      <stop offset="42%" stop-color="#BAE6FD" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="roomWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1324"/>
+      <stop offset="100%" stop-color="#131C32"/>
+    </linearGradient>
+
+    <linearGradient id="lampCone" x1="40%" y1="0%" x2="55%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="lampDeskPool" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="lampBulb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF9C3" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#FBBF24" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="laptopCyan" cx="50%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52"/>
+      <stop offset="52%" stop-color="#22D3EE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0E1526" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="laptopBug" cx="50%" cy="60%" r="55%">
+      <stop offset="0%" stop-color="#F87171" stop-opacity="0.5"/>
+      <stop offset="52%" stop-color="#FB923C" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0E1526" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="deskTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#282238"/>
+      <stop offset="100%" stop-color="#171424"/>
+    </linearGradient>
+
+    <linearGradient id="hoodieGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+
+    <linearGradient id="hairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#232A3B"/>
+      <stop offset="100%" stop-color="#0F131E"/>
+    </linearGradient>
+
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7DD3FC" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.52"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="stickerClip">
+      <rect x="10" y="10" width="340" height="320" rx="28"/>
+    </clipPath>
+
+    <clipPath id="windowClip">
+      <rect x="172" y="32" width="154" height="150" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    /* 16-second smooth late-night storytelling loop:
+       0% - 34%  : Peaceful coding
+       34% - 62% : Bug hit! White spinner on head + Owl squints and sweats
+       62% - 85% : Calmly reaches for water cup, lifts to drink, sets back down
+       85% - 100%: Calmly resumes coding */
+
+    @keyframes starTwinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes lampBreath {
+      0%, 100% { opacity: 0.84; }
+      50% { opacity: 1; }
+    }
+    @keyframes branchSway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(2.3deg); }
+    }
+
+    /* Character subtle head tilt on bug and drinking */
+    @keyframes headCycle {
+      0%, 33%   { transform: translate(0px, 0px) rotate(0deg); }
+      37%, 58%  { transform: translate(0px, 1px) rotate(-3.5deg); }
+      63%, 67%  { transform: translate(2px, 0px) rotate(3deg); }
+      72%, 78%  { transform: translate(1px, -3px) rotate(7deg); }
+      84%, 100% { transform: translate(0px, 0px) rotate(0deg); }
+    }
+
+    /* Hair ponytail gentle sway */
+    @keyframes ponytailSway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(3.2deg); }
+    }
+
+    /* Left arm typing rhythm */
+    @keyframes typeLeft {
+      0%, 6%, 12%, 18%, 24%, 30%, 87%, 93%, 99% { transform: translateY(0px); }
+      3%, 9%, 15%, 21%, 27%, 90%, 96% { transform: translateY(-2.4px); }
+      34%, 84% { transform: translateY(0px); }
+    }
+
+    /* Right arm typing state (visible during coding and bug, smoothly hands off to reaching arm during drink) */
+    @keyframes rightArmType {
+      0%, 6%, 12%, 18%, 24%, 30%, 87%, 93%, 99% { opacity: 1; transform: translateY(0px); }
+      3%, 9%, 15%, 21%, 27%, 90%, 96% { opacity: 1; transform: translateY(-2.4px); }
+      34%, 61% { opacity: 1; transform: translateY(0px); }
+      63%, 84% { opacity: 0; transform: translateY(0px); }
+      86%, 100%{ opacity: 1; transform: translateY(0px); }
+    }
+
+    /* Right drinking arm: anchored at shoulder (166, 218), smoothly reaches cup at (218, 244) and lifts to sip */
+    @keyframes drinkArm {
+      0%, 61%  { opacity: 0; transform: rotate(18deg); }
+      63%      { opacity: 1; transform: rotate(12deg); }
+      66%      { opacity: 1; transform: rotate(0deg); }
+      72%, 78% { opacity: 1; transform: translate(-12px, -6px) rotate(-52deg); }
+      82%      { opacity: 1; transform: rotate(0deg); }
+      84%      { opacity: 1; transform: rotate(14deg); }
+      86%, 100%{ opacity: 0; transform: rotate(18deg); }
+    }
+
+    /* Water cup: rests on desk (218, 244), pivots around exact same shoulder (166, 218) while lifted! */
+    @keyframes cupLift {
+      0%, 66%  { transform: rotate(0deg); }
+      72%, 78% { transform: translate(-12px, -6px) rotate(-52deg); }
+      82%, 100%{ transform: rotate(0deg); }
+    }
+    /* Keep cup upright-tilted gently during sip */
+    @keyframes cupCounterTilt {
+      0%, 66%  { transform: rotate(0deg); }
+      72%, 78% { transform: rotate(34deg); }
+      82%, 100%{ transform: rotate(0deg); }
+    }
+    /* Desk shadow fades out while cup is lifted */
+    @keyframes cupShadow {
+      0%, 66%  { opacity: 0.45; }
+      71%, 79% { opacity: 0.05; }
+      83%, 100%{ opacity: 0.45; }
+    }
+
+    /* Laptop cyan vs soft bug glow */
+    @keyframes screenNormal {
+      0%, 33%  { opacity: 0.95; }
+      16%      { opacity: 0.72; }
+      35%, 60% { opacity: 0.12; }
+      63%, 100%{ opacity: 0.95; }
+    }
+    @keyframes screenBug {
+      0%, 34%  { opacity: 0; }
+      37%, 58% { opacity: 0.95; }
+      47%      { opacity: 0.58; }
+      62%, 100%{ opacity: 0; }
+    }
+
+    /* White spinning loader above head during bug phase */
+    @keyframes spinnerShow {
+      0%, 34%  { opacity: 0; transform: scale(0.7); }
+      37%, 59% { opacity: 1; transform: scale(1); }
+      62%, 100%{ opacity: 0; transform: scale(0.75); }
+    }
+    @keyframes spinForever {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+
+    /* Owl eyes: normal + occasional cute blink vs deadpan bug squint */
+    @keyframes owlNormalEyes {
+      0%, 12%, 15%, 34%, 62%, 88%, 91%, 100% { opacity: 1; transform: scaleY(1); }
+      13.5%, 89.5% { opacity: 1; transform: scaleY(0.08); }
+      36%, 60% { opacity: 0; transform: scaleY(1); }
+    }
+    @keyframes owlSquintEyes {
+      0%, 35%  { opacity: 0; }
+      37%, 59% { opacity: 1; }
+      61%, 100%{ opacity: 0; }
+    }
+    @keyframes owlSweatDrop {
+      0%, 37%  { opacity: 0; transform: translateY(-4px) scale(0.7); }
+      40%      { opacity: 1; transform: translateY(0px) scale(1); }
+      58%      { opacity: 1; transform: translateY(7px) scale(1); }
+      61%, 100%{ opacity: 0; transform: translateY(10px) scale(0.8); }
+    }
+
+    .st1 { animation: starTwinkle 3.4s ease-in-out infinite; }
+    .st2 { animation: starTwinkle 4.2s ease-in-out 1.1s infinite; }
+    .st3 { animation: starTwinkle 2.9s ease-in-out 0.6s infinite; }
+    .lamp-g { animation: lampBreath 4.6s ease-in-out infinite; }
+    .branch-sway { transform-origin: 332px 134px; animation: branchSway 6.5s ease-in-out infinite; }
+
+    .head-g { transform-origin: 138px 186px; animation: headCycle 16s ease-in-out infinite; }
+    .pony-g { transform-origin: 138px 175px; animation: ponytailSway 4.8s ease-in-out infinite; }
+    .arm-l  { transform-origin: 112px 218px; animation: typeLeft 16s ease-in-out infinite; }
+    .arm-rt { transform-origin: 164px 218px; animation: rightArmType 16s ease-in-out infinite; }
+    .arm-dr { transform-origin: 166px 218px; animation: drinkArm 16s ease-in-out infinite; }
+    .cup-orbit { transform-origin: 166px 218px; animation: cupLift 16s ease-in-out infinite; }
+    .cup-tilt  { transform-origin: 218px 242px; animation: cupCounterTilt 16s ease-in-out infinite; }
+    .cup-sh    { animation: cupShadow 16s ease-in-out infinite; }
+
+    .scr-ok  { animation: screenNormal 16s ease-in-out infinite; }
+    .scr-bug { animation: screenBug 16s ease-in-out infinite; }
+
+    .loader-wrap { transform-origin: 138px 100px; animation: spinnerShow 16s ease-in-out infinite; }
+    .loader-rot  { transform-origin: 138px 100px; animation: spinForever 1.05s linear infinite; }
+
+    .owl-open  { transform-origin: 268px 105px; animation: owlNormalEyes 16s ease-in-out infinite; }
+    .owl-tired { animation: owlSquintEyes 16s ease-in-out infinite; }
+    .owl-sweat { transform-origin: 288px 94px; animation: owlSweatDrop 16s ease-in-out infinite; }
+  </style>
+
+  <!-- White Die-Cut Sticker Outer Border -->
+  <rect x="4" y="4" width="352" height="332" rx="33" fill="#F8FAFC"/>
+
+  <!-- Clipped Interior Scene -->
+  <g clip-path="url(#stickerClip)">
+    <!-- Cozy Dark Room Wall -->
+    <rect x="10" y="10" width="340" height="320" fill="url(#roomWall)"/>
+
+    <!-- Soft Moonlight Spill onto Wall -->
+    <polygon points="172,32 326,32 326,182 172,182 118,266 268,266" fill="#BAE6FD" opacity="0.035"/>
+
+    <!-- ==================== NIGHT WINDOW ==================== -->
+    <g>
+      <rect x="166" y="26" width="166" height="162" rx="14" fill="#1E293B" stroke="#0B1020" stroke-width="2.5"/>
+
+      <g clip-path="url(#windowClip)">
+        <rect x="172" y="32" width="154" height="150" fill="url(#skyGrad)"/>
+
+        <!-- Soft Moon Halo and Crescent Moon -->
+        <circle cx="208" cy="68" r="42" fill="url(#moonGlow)"/>
+        <path d="M 212 48 A 19 19 0 1 0 228 80 A 15 15 0 1 1 212 48 Z" fill="#FEF9C3" filter="url(#softGlow)"/>
+
+        <!-- Twinkling Night Stars -->
+        <circle cx="186" cy="50" r="1.4" fill="#E0F2FE" class="st1"/>
+        <circle cx="256" cy="46" r="1.6" fill="#FEF9C3" class="st2"/>
+        <circle cx="296" cy="56" r="1.2" fill="#BAE6FD" class="st3"/>
+        <circle cx="312" cy="82" r="1.5" fill="#E0F2FE" class="st1"/>
+        <circle cx="240" cy="76" r="1.1" fill="#BAE6FD" class="st3"/>
+        <circle cx="190" cy="112" r="1.2" fill="#E0F2FE" class="st2"/>
+
+        <!-- Distant Soft Night Silhouette -->
+        <path d="M 168 152 Q 194 142 220 150 Q 248 142 278 152 L 332 152 L 332 184 L 168 184 Z" fill="#0F172A" opacity="0.48"/>
+
+        <!-- Swaying Tree Branch + Perched Anime Owl -->
+        <g class="branch-sway">
+          <!-- Branch and Twigs -->
+          <path d="M 336 134 Q 292 130 256 135 Q 230 138 206 130" fill="none" stroke="#1E1B2E" stroke-width="6.5" stroke-linecap="round"/>
+          <path d="M 336 134 Q 292 130 256 135 Q 230 138 206 130" fill="none" stroke="#332D47" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M 232 135 Q 220 125 214 118" fill="none" stroke="#1E1B2E" stroke-width="3.2" stroke-linecap="round"/>
+          <!-- Minimalist Leaves -->
+          <ellipse cx="204" cy="128" rx="6" ry="3.2" transform="rotate(-18 204 128)" fill="#1E3A5F" stroke="#0F172A" stroke-width="1"/>
+          <ellipse cx="212" cy="116" rx="5.5" ry="2.8" transform="rotate(-48 212 116)" fill="#254E70" stroke="#0F172A" stroke-width="1"/>
+          <ellipse cx="308" cy="126" rx="6.5" ry="3.2" transform="rotate(-24 308 126)" fill="#1E3A5F" stroke="#0F172A" stroke-width="1"/>
+
+          <!-- Cute Minimalist Anime Owl (fully unobstructed above lower mullion!) -->
+          <g>
+            <!-- Little Feet gripping branch -->
+            <path d="M 261 131 L 261 136 M 264 131 L 264 136 M 273 131 L 273 136 M 276 131 L 276 136" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+            <!-- Round Plump Owl Body -->
+            <ellipse cx="268" cy="113" rx="16.5" ry="19" fill="#64748B" stroke="#0F172A" stroke-width="2"/>
+            <!-- Cute Ear Tufts -->
+            <path d="M 254 99 L 251 89 L 261 95 Z" fill="#475569" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M 282 99 L 285 89 L 275 95 Z" fill="#475569" stroke="#0F172A" stroke-width="1.8" stroke-linejoin="round"/>
+            <!-- Soft Cream Belly -->
+            <ellipse cx="268" cy="120" rx="10.5" ry="11" fill="#E2E8F0"/>
+            <!-- Tiny Feather Marks -->
+            <path d="M 263 118 Q 265 120 267 118 M 269 118 Q 271 120 273 118 M 266 123 Q 268 125 270 123" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-linecap="round"/>
+            <!-- Folded Side Wings -->
+            <path d="M 252 110 Q 248 120 255 127" fill="#475569" stroke="#0F172A" stroke-width="1.6"/>
+            <path d="M 284 110 Q 288 120 281 127" fill="#475569" stroke="#0F172A" stroke-width="1.6"/>
+            <!-- Face Disc -->
+            <circle cx="262" cy="105" r="6.5" fill="#CBD5E1"/>
+            <circle cx="274" cy="105" r="6.5" fill="#CBD5E1"/>
+            <!-- Little Yellow Beak -->
+            <polygon points="268,106 265.5,110.5 270.5,110.5" fill="#FBBF24" stroke="#0F172A" stroke-width="1.1" stroke-linejoin="round"/>
+
+            <!-- Owl Normal Eyes (with occasional blink) -->
+            <g class="owl-open">
+              <circle cx="262" cy="105" r="3.4" fill="#0F172A"/>
+              <circle cx="274" cy="105" r="3.4" fill="#0F172A"/>
+              <circle cx="263.2" cy="103.8" r="1.2" fill="#FFFFFF"/>
+              <circle cx="275.2" cy="103.8" r="1.2" fill="#FFFFFF"/>
+            </g>
+
+            <!-- Owl Deadpan Squinted Eyes (during Bug Phase) -->
+            <g class="owl-tired">
+              <rect x="257.5" y="103.8" width="9" height="3" rx="1.2" fill="#0F172A"/>
+              <rect x="269.5" y="103.8" width="9" height="3" rx="1.2" fill="#0F172A"/>
+              <line x1="257" y1="103.5" x2="267" y2="103.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+              <line x1="269" y1="103.5" x2="279" y2="103.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+            </g>
+
+            <!-- Anime Sweat Drop beside Owl during Bug Phase -->
+            <g class="owl-sweat">
+              <path d="M 290 88 C 290 88 295 95 295 98.5 A 5 5 0 1 1 285 98.5 C 285 95 290 88 290 88 Z" fill="#7DD3FC" stroke="#0F172A" stroke-width="1.3"/>
+              <ellipse cx="288.5" cy="97.5" rx="1.1" ry="2.1" fill="#FFFFFF" opacity="0.85"/>
+            </g>
+          </g>
+        </g>
+
+        <!-- Clean Vertical Window Mullion (placed left of owl so owl is 100% unobstructed!) -->
+        <line x1="238" y1="32" x2="238" y2="182" stroke="#1E293B" stroke-width="4"/>
+        <line x1="172" y1="146" x2="326" y2="146" stroke="#1E293B" stroke-width="3.5"/>
+      </g>
+
+      <rect x="172" y="32" width="154" height="150" rx="10" fill="none" stroke="#334155" stroke-width="2"/>
+      <rect x="160" y="182" width="178" height="8" rx="4" fill="#334155" stroke="#0B1020" stroke-width="2"/>
+    </g>
+
+    <!-- ==================== COZY DESK AND WARM LAMP ==================== -->
+    <rect x="10" y="250" width="340" height="80" fill="url(#deskTop)"/>
+    <line x1="10" y1="250" x2="350" y2="250" stroke="#475569" stroke-width="2.2"/>
+
+    <!-- Soft Warm Golden Lamp Light Cone + Gentle Desk Glow Pool -->
+    <polygon class="lamp-g" points="42,168 78,168 122,272 10,272" fill="url(#lampCone)"/>
+    <ellipse class="lamp-g" cx="62" cy="264" rx="56" ry="15" fill="url(#lampDeskPool)"/>
+
+    <!-- Minimalist Warm Desk Lamp (Left) -->
+    <g>
+      <ellipse cx="44" cy="254" rx="18" ry="4.5" fill="#334155" stroke="#0B1020" stroke-width="1.8"/>
+      <path d="M 40 252 L 32 206 L 54 168" fill="none" stroke="#475569" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="32" cy="206" r="3" fill="#94A3B8"/>
+      <path d="M 42 162 L 66 154 L 78 172 L 42 175 Z" fill="#D97706" stroke="#0B1020" stroke-width="2" stroke-linejoin="round"/>
+      <ellipse cx="60" cy="173" rx="12" ry="4.5" fill="#FEF3C7" filter="url(#softGlow)"/>
+      <circle cx="60" cy="174" r="18" fill="url(#lampBulb)" class="lamp-g"/>
+    </g>
+
+    <!-- ==================== GLOWING LAPTOP ==================== -->
+    <ellipse cx="144" cy="212" rx="74" ry="46" fill="url(#laptopCyan)" class="scr-ok"/>
+    <ellipse cx="144" cy="212" rx="74" ry="46" fill="url(#laptopBug)" class="scr-bug"/>
+
+    <g>
+      <rect x="98" y="244" width="90" height="7" rx="3" fill="#475569" stroke="#0B1020" stroke-width="1.8"/>
+      <rect x="104" y="196" width="78" height="50" rx="6" fill="#334155" stroke="#0B1020" stroke-width="2"/>
+      <path d="M 107 197 L 179 197" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" class="scr-ok" opacity="0.9"/>
+      <path d="M 107 197 L 179 197" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" class="scr-bug" opacity="0.9"/>
+      <circle cx="143" cy="220" r="3.2" fill="#94A3B8" opacity="0.55"/>
+    </g>
+
+    <!-- ==================== WATER CUP (SYNCHRONIZED WITH SHOULDER-ANCHORED ARM) ==================== -->
+    <!-- Desk Shadow under Cup -->
+    <ellipse cx="218" cy="256" rx="12" ry="3.2" fill="#0B1020" class="cup-sh"/>
+
+    <g class="cup-orbit">
+      <g class="cup-tilt">
+        <!-- Translucent Glass Cup -->
+        <path d="M 209 230 L 227 230 L 224.5 254 Q 218 256.5 211.5 254 Z" fill="#E0F2FE" fill-opacity="0.24" stroke="#BAE6FD" stroke-width="1.8" stroke-linejoin="round"/>
+        <!-- Cool Water Inside -->
+        <path d="M 210.5 239 L 225.5 239 L 224 253 Q 218 255.2 212 253 Z" fill="url(#waterGrad)"/>
+        <ellipse cx="218" cy="239" rx="7.5" ry="1.8" fill="#BAE6FD" opacity="0.85"/>
+        <!-- Glass Rim and Shine -->
+        <ellipse cx="218" cy="230" rx="9" ry="2.2" fill="none" stroke="#E0F2FE" stroke-width="1.4"/>
+        <line x1="213" y1="234" x2="214" y2="250" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.65"/>
+      </g>
+    </g>
+
+    <!-- ==================== CHARACTER (BACK VIEW, TIED HAIR) ==================== -->
+    <g>
+      <!-- Cozy Chair Backrest -->
+      <rect x="94" y="254" width="88" height="76" rx="14" fill="#1E293B" stroke="#0B1020" stroke-width="2.2"/>
+      <rect x="102" y="262" width="72" height="58" rx="9" fill="#273449"/>
+
+      <!-- Left Arm (Typing) -->
+      <g class="arm-l">
+        <path d="M 106 218 Q 92 232 98 248 L 112 246 Q 108 234 116 226 Z" fill="#1E293B" stroke="#0B1020" stroke-width="2" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Right Arm State A: Typing on Keyboard -->
+      <g class="arm-rt">
+        <path d="M 170 218 Q 184 232 178 248 L 164 246 Q 168 234 160 226 Z" fill="#1E293B" stroke="#0B1020" stroke-width="2" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Right Arm State B: Shoulder-Anchored Drinking Arm (rotates smoothly with Cup around 166,218!) -->
+      <g class="arm-dr">
+        <path d="M 164 214 Q 186 238 214 242 L 214 251 Q 180 250 158 226 Z" fill="#1E293B" stroke="#0B1020" stroke-width="2" stroke-linejoin="round"/>
+        <!-- Cute Hand gripping the side of the water glass -->
+        <circle cx="214" cy="245" r="5.5" fill="#FDE2C8" stroke="#0B1020" stroke-width="1.6"/>
+      </g>
+
+      <!-- Back Torso / Oversized Hoodie -->
+      <path d="M 98 272 Q 96 218 118 206 L 158 206 Q 180 218 178 272 Z" fill="url(#hoodieGrad)" stroke="#0B1020" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Hoodie Hood Fold -->
+      <path d="M 116 206 Q 138 228 160 206 Q 152 218 138 220 Q 124 218 116 206 Z" fill="#475569" stroke="#0B1020" stroke-width="1.8" stroke-linejoin="round"/>
+      <!-- Warm Lamp Rim Highlight on Left Shoulder -->
+      <path d="M 102 248 Q 102 220 117 209" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" opacity="0.48"/>
+
+      <!-- Head (Back View Only - Never Shows Face!) -->
+      <g class="head-g">
+        <rect x="131" y="192" width="14" height="16" rx="5" fill="#F3CBA8" stroke="#0B1020" stroke-width="1.8"/>
+        <ellipse cx="109" cy="172" rx="4.5" ry="6.5" fill="#F3CBA8" stroke="#0B1020" stroke-width="1.8"/>
+        <ellipse cx="167" cy="172" rx="4.5" ry="6.5" fill="#F3CBA8" stroke="#0B1020" stroke-width="1.8"/>
+
+        <!-- Main Anime Hair Back Head -->
+        <path d="M 107 172 C 105 144, 120 130, 138 130 C 156 130, 171 144, 169 172 C 168 188, 156 196, 138 196 C 120 196, 108 188, 107 172 Z"
+              fill="url(#hairGrad)" stroke="#0B1020" stroke-width="2.2"/>
+
+        <!-- Cute Loose Anime Hair Strands -->
+        <path d="M 107 166 Q 102 174 105 181 M 169 166 Q 174 174 171 181 M 119 191 L 115 198 M 157 191 L 162 197"
+              fill="none" stroke="#0F131E" stroke-width="2.2" stroke-linecap="round"/>
+
+        <!-- Soft Anime Hair Highlights (Moonlight Cyan + Warm Lamp Gold) -->
+        <path d="M 118 148 Q 138 139 158 148" fill="none" stroke="#7DD3FC" stroke-width="2.1" stroke-linecap="round" opacity="0.38"/>
+        <path d="M 110 162 Q 112 146 123 138" fill="none" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+
+        <!-- Tied Hair (Cute Low Ponytail with Hair Tie Band) -->
+        <g class="pony-g">
+          <rect x="131" y="172" width="14" height="6" rx="3" fill="#38BDF8" stroke="#0B1020" stroke-width="1.6"/>
+          <path d="M 134 177 C 125 186, 124 200, 134 207 C 138 210, 145 207, 149 201 C 154 194, 150 183, 142 177 Z"
+                fill="#1E2433" stroke="#0B1020" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M 137 180 Q 134 192 138 202 M 142 180 Q 145 190 142 199" fill="none" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- ==================== BUG LOADING SPINNER ON HEAD ==================== -->
+      <g class="loader-wrap">
+        <circle cx="138" cy="100" r="17" fill="#0B1020" fill-opacity="0.58"/>
+        <g class="loader-rot">
+          <circle cx="138" cy="100" r="11.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3.2"/>
+          <path d="M 138 88.5 A 11.5 11.5 0 0 1 149.5 100" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" filter="url(#softGlow)"/>
+          <circle cx="149.5" cy="100" r="2.2" fill="#FFFFFF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Inner Rim -->
+  <rect x="10" y="10" width="340" height="320" rx="28" fill="none" stroke="#334155" stroke-width="1.6"/>
+</svg>
