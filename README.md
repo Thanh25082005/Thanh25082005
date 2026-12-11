@@ -39,8 +39,7 @@
 ## `01` // System Profile
 
 <p align="center">
-  <img src="./assets/terminal-about.svg" alt="Interactive Profile Terminal" width="49%" />
-  <img src="./assets/lofi-coder.gif" alt="Late-Night Coding Animation" width="49%" />
+  <img src="./assets/terminal-about.gif" alt="Interactive Profile Terminal with Late-Night Coding Loop" width="100%" />
 </p>
 
 <p align="center">
