@@ -43,19 +43,6 @@
   <img src="./assets/lofi-coder.gif" alt="Late-Night Coding Animation" width="49%" />
 </p>
 
-<details>
-  <summary><b>▸ Experience &amp; Community Roles</b> — AHT Tech (BC3 AI HIVE), Lab ISA @ HaUI, HIT Club</summary>
-  <br />
-
-| Period | Role &amp; Organization | Focus |
-| :--- | :--- | :--- |
-| **2026** | **Former AI Developer** — *AHT Tech (BC3 AI HIVE)* | Real-time Voice AI &amp; OCR services; integrated fine-tuned speech models (**Loli 2.5** &amp; **Loly 3.5**) for Evom Labs; GPU compute/VRAM &amp; latency profiling; streaming FastAPI + WebSocket backends on Linux/Docker; mentored AI interns. |
-| **2025 – Present** | **Research Member** — *Lab ISA @ HaUI* | Applied ML &amp; hybrid models for educational predictive analytics; co-author of a published journal paper (Mar 2026). |
-| **2023 – Present** | **Teaching Assistant / Mentor** — *HIT Informatics Club @ HaUI* | Python, competitive algorithms, and AI/ML fundamentals (k-NN, CNN, LSTM, Transformer) for AI Class 2025. |
-| **2023 – Present** | **Competitive Programmer** — *HaUI CP Team* | University &amp; national informatics/ICPC competitions — data structures, algorithms, complexity analysis. |
-
-</details>
-
 <p align="center">
   <img src="./assets/divider.svg" alt="Cyber Neon Divider" width="100%" />
 </p>
