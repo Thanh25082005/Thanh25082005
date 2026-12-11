@@ -39,7 +39,8 @@
 ## `01` // System Profile
 
 <p align="center">
-  <img src="./assets/terminal-about.svg" alt="Interactive Profile Terminal & Core Domains HUD" width="100%" />
+  <img src="./assets/terminal-about.svg" alt="Interactive Profile Terminal" width="49%" />
+  <img src="./assets/lofi-coder.gif" alt="Late-Night Coding Animation" width="49%" />
 </p>
 
 <details>
