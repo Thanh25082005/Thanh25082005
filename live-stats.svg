@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Live GitHub and Codeforces Telemetry">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0C1426"/>
+    </linearGradient>
+    <linearGradient id="panelStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="barIndigo" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, Consolas, Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    @keyframes barPulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes dotBlink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    @keyframes ringPulse {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    .spark-bar { animation: barPulse 2.8s ease-in-out infinite; }
+    .live-dot { animation: dotBlink 1.8s ease-in-out infinite; }
+    .gauge-arc { animation: ringPulse 3.2s ease-in-out infinite; }
+  </style>
+
+  <!-- LEFT PANEL: GitHub Telemetry -->
+  <g>
+    <rect x="2" y="2" width="556" height="246" rx="14" fill="url(#panelBg)" stroke="url(#panelStroke)" stroke-width="1.4"/>
+    <circle cx="24" cy="26" r="4" fill="#10B981" class="live-dot" filter="url(#glow)"/>
+    <text x="36" y="30" class="mono" font-size="11" font-weight="600" fill="#38BDF8" letter-spacing="1.4">GITHUB TELEMETRY // @Thanh25082005</text>
+    <text x="534" y="30" text-anchor="end" class="mono" font-size="10" fill="#64748B">SYNCED 2026-12-12</text>
+
+    <!-- KPI Row -->
+    <g transform="translate(24, 48)">
+      <rect x="0" y="0" width="160" height="56" rx="10" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+      <text x="14" y="20" class="mono" font-size="9.5" fill="#94A3B8" letter-spacing="1">CONTRIBUTIONS (12M)</text>
+      <text x="14" y="44" class="sans" font-size="22" font-weight="800" fill="#F8FAFC">193</text>
+
+      <rect x="174" y="0" width="160" height="56" rx="10" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+      <text x="188" y="20" class="mono" font-size="9.5" fill="#94A3B8" letter-spacing="1">BEST STREAK</text>
+      <text x="188" y="44" class="sans" font-size="22" font-weight="800" fill="#38BDF8">5 <tspan font-size="12" font-weight="600" fill="#64748B">days</tspan></text>
+
+      <rect x="348" y="0" width="160" height="56" rx="10" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+      <text x="362" y="20" class="mono" font-size="9.5" fill="#94A3B8" letter-spacing="1">PUBLIC REPOS</text>
+      <text x="362" y="44" class="sans" font-size="22" font-weight="800" fill="#A5B4FC">20</text>
+    </g>
+
+    <!-- 14-Week Activity Bars -->
+    <text x="24" y="122" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.2">14-WEEK CONTRIBUTION CADENCE</text>
+    <line x1="24" y1="172" x2="532" y2="172" stroke="#1E293B" stroke-width="1"/>
+      <rect x="31.1" y="165.0" width="22.0" height="5.0" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.0s"/>
+      <rect x="67.4" y="160.0" width="22.0" height="10.0" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.12s"/>
+      <rect x="103.7" y="165.0" width="22.0" height="5.0" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.24s"/>
+      <rect x="140.0" y="152.6" width="22.0" height="17.4" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.36s"/>
+      <rect x="176.3" y="147.6" width="22.0" height="22.4" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.48s"/>
+      <rect x="212.6" y="160.0" width="22.0" height="10.0" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.6s"/>
+      <rect x="248.9" y="155.8" width="22.0" height="14.2" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.72s"/>
+      <rect x="285.1" y="136.7" width="22.0" height="33.3" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.84s"/>
+      <rect x="321.4" y="128.6" width="22.0" height="41.4" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:0.96s"/>
+      <rect x="357.7" y="165.0" width="22.0" height="5.0" rx="3.5" fill="url(#barIndigo)" class="spark-bar" style="animation-delay:1.08s"/>
+      <rect x="394.0" y="165.0" width="22.0" height="5.0" rx="3.5" fill="url(#barCyan)" class="spark-bar" style="animation-delay:1.2s"/>
+      <rect x="430.3" y="165.0" width="22.0" height="5.0" rx="3.5" fill="url(#barCyan)" class="spark-bar" style="animation-delay:1.32s"/>
+      <rect x="466.6" y="165.0" width="22.0" height="5.0" rx="3.5" fill="url(#barCyan)" class="spark-bar" style="animation-delay:1.44s"/>
+      <rect x="502.9" y="124.0" width="22.0" height="46.0" rx="3.5" fill="url(#barCyan)" class="spark-bar" style="animation-delay:1.56s"/>
+
+    <!-- Top Languages -->
+    <text x="24" y="191" class="mono" font-size="9.5" fill="#64748B" letter-spacing="1.2">PRIMARY LANGUAGES (PUBLIC REPOS)</text>
+      <rect x="24.0" y="198" width="381.0" height="7" rx="3.5" fill="#38BDF8"/>
+      <rect x="407.5" y="198" width="71.2" height="7" rx="3.5" fill="#FBBF24"/>
+      <rect x="481.2" y="198" width="22.4" height="7" rx="3.5" fill="#34D399"/>
+      <rect x="506.1" y="198" width="14.3" height="7" rx="3.5" fill="#818CF8"/>
+      <rect x="522.9" y="198" width="9.1" height="7" rx="3.5" fill="#22D3EE"/>
+      <circle cx="28.0" cy="221" r="3.5" fill="#38BDF8"/><text x="36.0" y="225" class="mono" font-size="10.5" fill="#CBD5E1">Python 75%</text>
+      <circle cx="122.0" cy="221" r="3.5" fill="#FBBF24"/><text x="130.0" y="225" class="mono" font-size="10.5" fill="#CBD5E1">JavaScript 14%</text>
+      <circle cx="244.8" cy="221" r="3.5" fill="#34D399"/><text x="252.8" y="225" class="mono" font-size="10.5" fill="#CBD5E1">HTML 5%</text>
+      <circle cx="332.8" cy="221" r="3.5" fill="#818CF8"/><text x="340.8" y="225" class="mono" font-size="10.5" fill="#CBD5E1">TypeScript 3%</text>
+      <circle cx="448.4" cy="221" r="3.5" fill="#22D3EE"/><text x="456.4" y="225" class="mono" font-size="10.5" fill="#CBD5E1">CSS 2%</text>
+  </g>
+
+  <!-- RIGHT PANEL: Codeforces Arena -->
+  <g transform="translate(574, 0)">
+    <rect x="2" y="2" width="382" height="246" rx="14" fill="url(#panelBg)" stroke="url(#panelStroke)" stroke-width="1.4"/>
+    <circle cx="24" cy="26" r="4" fill="#38BDF8" class="live-dot" filter="url(#glow)"/>
+    <text x="36" y="30" class="mono" font-size="11" font-weight="600" fill="#A5B4FC" letter-spacing="1.4">CODEFORCES // @ThanhABC</text>
+
+    <!-- Animated Rating Gauge -->
+    <g transform="translate(86, 126)">
+      <circle cx="0" cy="0" r="48" fill="#0B1324" stroke="#1E293B" stroke-width="8"/>
+      <circle cx="0" cy="0" r="48" fill="none" stroke="url(#gaugeGrad)" stroke-width="8" stroke-linecap="round"
+              stroke-dasharray="233.1 68.5" transform="rotate(-90)" class="gauge-arc" filter="url(#glow)"/>
+      <text x="0" y="-4" text-anchor="middle" class="sans" font-size="26" font-weight="800" fill="#F8FAFC">1623</text>
+      <text x="0" y="15" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1">EXPERT</text>
+      <text x="0" y="30" text-anchor="middle" class="mono" font-size="8.5" fill="#64748B">PEAK RATING</text>
+    </g>
+
+    <!-- Codeforces Stats List -->
+    <g transform="translate(164, 62)">
+      <rect x="0" y="0" width="198" height="44" rx="9" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+      <text x="12" y="17" class="mono" font-size="9" fill="#64748B" letter-spacing="1">PROBLEMS SOLVED</text>
+      <text x="12" y="36" class="sans" font-size="17" font-weight="700" fill="#34D399">223+ <tspan font-size="11" font-weight="500" fill="#94A3B8">AC</tspan></text>
+
+      <rect x="0" y="54" width="198" height="44" rx="9" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+      <text x="12" y="71" class="mono" font-size="9" fill="#64748B" letter-spacing="1">PEAK TIER</text>
+      <text x="12" y="90" class="sans" font-size="16" font-weight="700" fill="#38BDF8">Expert <tspan font-size="11" font-weight="500" fill="#94A3B8">(Max 1623)</tspan></text>
+
+      <rect x="0" y="108" width="198" height="44" rx="9" fill="#0B1324" stroke="#1E293B" stroke-width="1"/>
+      <text x="12" y="125" class="mono" font-size="9" fill="#64748B" letter-spacing="1">CONTEST HIGHLIGHTS</text>
+      <text x="12" y="144" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">2nd ICPC HaUI · 3rd Nat. OLP</text>
+    </g>
+
+    <text x="24" y="226" class="mono" font-size="9.5" fill="#64748B">ALGORITHMS · C++ · DATA STRUCTURES · COMPLEXITY</text>
+  </g>
+</svg>
